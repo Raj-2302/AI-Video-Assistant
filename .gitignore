@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+# Downloaded videos and audio
+downloades/*
+!downloades/.gitkeep
+
